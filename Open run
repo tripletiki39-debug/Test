@@ -1,0 +1,15 @@
+FloatingPanel/
+│
+├── app/
+│   └── src/
+│       └── main/
+│           ├── java/com/example/floatingpanel/
+│           │   ├── MainActivity.kt
+│           │   ├── FloatingPanelService.kt
+│           │   ├── AppWatcherService.kt
+│           │   └── PanelReceiver.kt
+│           │
+│           ├── res/xml/
+│           │   └── accessibility_config.xml
+│           │
+│           └── AndroidManifest.xml
