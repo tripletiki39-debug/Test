@@ -1,0 +1,22 @@
+package com.example.floatingpanel
+
+import android.content.BroadcastReceiver
+import android.content.Context
+import android.content.Intent
+
+class PanelReceiver : BroadcastReceiver() {
+
+    override fun onReceive(
+        context: Context,
+        intent: Intent
+    ) {
+        if (intent.action == "CLOSE_FLOATING_PANEL") {
+            val closeIntent = Intent(
+                context,
+                FloatingPanelService::class.java
+            )
+            closeIntent.action = "CLOSE_PANEL"
+            context.startService(closeIntent)
+        }
+    }
+}
